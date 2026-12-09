@@ -1,0 +1,9 @@
+# Python 3.11; install the appropriate CUDA build of torch first.
+torch==2.5.1
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+tqdm>=4.66,<5
+# OpenCity download and California HDF5 preparation:
+huggingface-hub>=0.29,<1
+tables>=3.9,<4
